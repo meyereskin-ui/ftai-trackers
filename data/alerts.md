@@ -229,3 +229,7 @@
 ## 2026-11-20T12:18:24Z · insider · 1 alert(s)
 
 - **FORM 4** ⚪ Goodwin Paul R, Director · gift 3,000 sh on 2026-11-18 · holds 80,083 after · [filing](https://www.sec.gov/Archives/edgar/data/1590364/000159036426000094/)
+
+## 2026-11-23T12:18:26Z · fleet · 1 alert(s)
+
+- **CFM56 TRANSFER** ⚪ N330FL BOEING 737-86D s/n 33471: BANK OF UTAH OWNER TRUSTEE (lessor trust) → BANK OF UTAH TRUSTEE (lessor trust)
