@@ -233,3 +233,18 @@
 ## 2026-11-23T12:18:26Z · fleet · 1 alert(s)
 
 - **CFM56 TRANSFER** ⚪ N330FL BOEING 737-86D s/n 33471: BANK OF UTAH OWNER TRUSTEE (lessor trust) → BANK OF UTAH TRUSTEE (lessor trust)
+
+## 2026-11-24T12:17:32Z · fleet · 2 alert(s)
+
+- **CFM56 TRANSFER** ⚪ N899NN BOEING 737-823 s/n 31151: BANK OF UTAH OWNER TRUSTEE (lessor trust) → BANK OF UTAH TRUSTEE (lessor trust)
+- **CFM56 TRANSFER** ⚪ N918VD BOEING 737-8EH s/n 34277: BANK OF UTAH OWNER TRUSTEE (lessor trust) → BANK OF UTAH TRUSTEE (lessor trust)
+
+## 2026-11-24T12:17:42Z · edgar · 7 alert(s)
+
+- **FUND MARK** 🔴 GUGGENHEIM FUNDS TRUST · N-PORT filed 2026-11-23 · FTAI AIRCRAFT LEASING DDTL FUNDED: bal 726,874 PA → value $726,461, 99.9% of par; FTAI AIRCRAFT LEASING DDTL UNF: bal 606,746 PA → value $0, 0.0% of par · [filing](https://www.sec.gov/Archives/edgar/data/88525/000094040026046621/primary_doc.xml)
+- **FUND MARK** 🔴 GUGGENHEIM FUNDS TRUST · N-PORT filed 2026-11-23 · FTAI AIRCRAFT LEASING DDTL UNF: bal 19,200,584 PA → value $0, 0.0% of par; FTAI AIRCRAFT LEASING DDTL FUNDED: bal 23,002,034 PA → value $22,988,971, 99.9% of par · [filing](https://www.sec.gov/Archives/edgar/data/88525/000094040026046639/primary_doc.xml)
+- **FUND MARK** 🔴 GUGGENHEIM FUNDS TRUST · N-PORT filed 2026-11-23 · FTAI AIRCRAFT LEASING DDTL UNF: bal 450,166 PA → value $0; FTAI AIRCRAFT LEASING DDTL FUNDED: bal 539,293 PA → value $538,987, 99.9% of par · [filing](https://www.sec.gov/Archives/edgar/data/88525/000094040026046637/primary_doc.xml)
+- **FUND MARK** 🔴 GUGGENHEIM FUNDS TRUST · N-PORT filed 2026-11-23 · FTAI AIRCRAFT LEASING DDTL UNF: bal 567,601 PA → value $0, 0.0% of par; FTAI AIRCRAFT LEASING DDTL FUNDED: bal 679,979 PA → value $679,592, 99.9% of par · [filing](https://www.sec.gov/Archives/edgar/data/88525/000094040026046640/primary_doc.xml)
+- **FUND MARK** 🔴 GUGGENHEIM FUNDS TRUST · N-PORT filed 2026-11-23 · FTAI AIRCRAFT LEASING DDTL UNF: bal 6,145,753 PA → value $0, 0.0% of par; FTAI AIRCRAFT LEASING DDTL FUNDED: bal 7,362,527 PA → value $7,358,345, 99.9% of par · [filing](https://www.sec.gov/Archives/edgar/data/88525/000094040026046634/primary_doc.xml)
+- **FUND MARK** 🔴 GUGGENHEIM FUNDS TRUST · N-PORT filed 2026-11-23 · FTAI AIRCRAFT LEASING DDTL UNF: bal 6,654,637 PA → value $0, 0.0% of par; FTAI AIRCRAFT LEASING DDTL FUNDED: bal 7,972,163 PA → value $7,967,635, 99.9% of par · [filing](https://www.sec.gov/Archives/edgar/data/88525/000094040026046622/primary_doc.xml)
+- **FUND MARK** 🔴 Guggenheim Strategy Funds Trust · N-PORT filed 2026-11-23 · FTAI AIRCRAFT LEASING DDTL UNF: bal 137,007 PA → value $0; FTAI AIRCRAFT LEASING DDTL FUNDED: bal 164,133 PA → value $164,040, 99.9% of par · [filing](https://www.sec.gov/Archives/edgar/data/1601445/000094040026046649/primary_doc.xml)
