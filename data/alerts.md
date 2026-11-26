@@ -248,3 +248,11 @@
 - **FUND MARK** 🔴 GUGGENHEIM FUNDS TRUST · N-PORT filed 2026-11-23 · FTAI AIRCRAFT LEASING DDTL UNF: bal 6,145,753 PA → value $0, 0.0% of par; FTAI AIRCRAFT LEASING DDTL FUNDED: bal 7,362,527 PA → value $7,358,345, 99.9% of par · [filing](https://www.sec.gov/Archives/edgar/data/88525/000094040026046634/primary_doc.xml)
 - **FUND MARK** 🔴 GUGGENHEIM FUNDS TRUST · N-PORT filed 2026-11-23 · FTAI AIRCRAFT LEASING DDTL UNF: bal 6,654,637 PA → value $0, 0.0% of par; FTAI AIRCRAFT LEASING DDTL FUNDED: bal 7,972,163 PA → value $7,967,635, 99.9% of par · [filing](https://www.sec.gov/Archives/edgar/data/88525/000094040026046622/primary_doc.xml)
 - **FUND MARK** 🔴 Guggenheim Strategy Funds Trust · N-PORT filed 2026-11-23 · FTAI AIRCRAFT LEASING DDTL UNF: bal 137,007 PA → value $0; FTAI AIRCRAFT LEASING DDTL FUNDED: bal 164,133 PA → value $164,040, 99.9% of par · [filing](https://www.sec.gov/Archives/edgar/data/1601445/000094040026046649/primary_doc.xml)
+
+## 2026-11-26T12:16:29Z · fleet · 1 alert(s)
+
+- **CFM56 TRANSFER** ⚪ N8118E BOEING 737-823 s/n 29551:  (other) → TVPX TRUST CO LLC TRUSTEE (lessor trust)
+
+## 2026-11-26T12:16:33Z · edgar · 1 alert(s)
+
+- **FUND MARK** 🔴 Apollo S3 Private Markets Fund · N-PORT filed 2026-11-25 · FTAI Aircraft Leasing Offshore SPV (2025) L.P.: bal 0 OU → value $6,940,986 · [filing](https://www.sec.gov/Archives/edgar/data/1978024/000141036826124325/primary_doc.xml)
